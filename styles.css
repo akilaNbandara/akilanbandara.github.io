@@ -1,0 +1,19 @@
+nav > * {
+	display: inline;
+
+}
+
+nav > ul {
+	float: right;
+	display: flex;
+	list-style: none;
+	padding: 0;
+}
+
+nav li {
+	margin-left: 1rem;
+}
+
+nav li::before {
+	content: '/ ';
+}
